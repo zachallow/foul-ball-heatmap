@@ -1,0 +1,162 @@
+{
+  "stadium_id": "yankee_stadium",
+  "name": "Yankee Stadium",
+  "team": "NYY",
+  "altitude_ft": 55,
+  "capacity": 46537,
+  "notes": "Opened 2009. Notable for large foul territory near home plate and short RF porch (314 ft). LF foul pole at 318 ft, RF at 314 ft.",
+  "foul_poles": {
+    "left":  { "x": -224.9, "y": 224.9, "z": 40, "label": "LF Foul Pole" },
+    "right": { "x":  222.0, "y": 222.0, "z": 40, "label": "RF Foul Pole" }
+  },
+  "anchor_tests": [
+    { "x":   0, "y": -35, "expected_section": "backstop",         "description": "Behind home plate" },
+    { "x":  70, "y":  30, "expected_section": "field_box_1b",     "description": "1B field box" },
+    { "x": -70, "y":  30, "expected_section": "field_box_3b",     "description": "3B field box" },
+    { "x": 200, "y": 170, "expected_section": "rf_main_deck",     "description": "RF main deck" }
+  ],
+  "sections": [
+    {
+      "section_id": "backstop",
+      "name": "Home Plate Bleachers / Legends Suite",
+      "tier": "field_level",
+      "elevation_ft": 3.0,
+      "capacity": 500,
+      "tags": ["foul_territory", "behind_plate", "premium"],
+      "polygon": [
+        [-40, -70], [-40,  5],
+        [ 40,  5],  [ 40, -70]
+      ]
+    },
+    {
+      "section_id": "field_box_1b",
+      "name": "Field Level 1B Side (Sections 109-131)",
+      "tier": "field_level",
+      "elevation_ft": 4.0,
+      "capacity": 3500,
+      "tags": ["foul_territory", "first_base_side"],
+      "polygon": [
+        [  5,  -5], [ 40,  -5],
+        [110,  30], [175, 110],
+        [160, 190], [  5, 190]
+      ]
+    },
+    {
+      "section_id": "field_box_3b",
+      "name": "Field Level 3B Side (Sections 127-131, 227-232)",
+      "tier": "field_level",
+      "elevation_ft": 4.0,
+      "capacity": 3500,
+      "tags": ["foul_territory", "third_base_side"],
+      "polygon": [
+        [ -5,  -5], [ -5, 190],
+        [-160, 190], [-175, 110],
+        [-110,  30], [ -40,  -5]
+      ]
+    },
+    {
+      "section_id": "rf_main_deck",
+      "name": "Main Deck RF (Sections 103-108)",
+      "tier": "main",
+      "elevation_ft": 10.0,
+      "capacity": 4000,
+      "tags": ["right_field", "foul_territory"],
+      "polygon": [
+        [140,  80], [140, 230],
+        [225, 220], [230,  90],
+        [185,  55]
+      ]
+    },
+    {
+      "section_id": "rf_porch",
+      "name": "RF Short Porch (Sections 101-103)",
+      "tier": "main",
+      "elevation_ft": 14.0,
+      "capacity": 2000,
+      "tags": ["right_field", "short_porch"],
+      "polygon": [
+        [185,  55], [230,  90],
+        [270, 100], [275,  55],
+        [240,  30]
+      ]
+    },
+    {
+      "section_id": "lf_main_deck",
+      "name": "Main Deck LF (Sections 131-136)",
+      "tier": "main",
+      "elevation_ft": 10.0,
+      "capacity": 4000,
+      "tags": ["left_field", "foul_territory"],
+      "polygon": [
+        [-140,  80], [-185,  55],
+        [-230,  90], [-225, 220],
+        [-140, 230]
+      ]
+    },
+    {
+      "section_id": "main_deck_1b",
+      "name": "Main Deck 1B (Sections 109-115)",
+      "tier": "main",
+      "elevation_ft": 15.0,
+      "capacity": 5000,
+      "tags": ["first_base_side"],
+      "polygon": [
+        [  5, -25], [ 50, -25],
+        [140,  45], [165, 175],
+        [165, 220], [  5, 220]
+      ]
+    },
+    {
+      "section_id": "main_deck_3b",
+      "name": "Main Deck 3B (Sections 215-227)",
+      "tier": "main",
+      "elevation_ft": 15.0,
+      "capacity": 5000,
+      "tags": ["third_base_side"],
+      "polygon": [
+        [ -5, -25], [ -5, 220],
+        [-165, 220], [-165, 175],
+        [-140,  45], [ -50, -25]
+      ]
+    },
+    {
+      "section_id": "upper_deck_1b",
+      "name": "Upper Deck 1B (Sections 309-320)",
+      "tier": "upper",
+      "elevation_ft": 55.0,
+      "capacity": 6000,
+      "tags": ["first_base_side", "upper"],
+      "polygon": [
+        [  5, -40], [ 60, -40],
+        [175,  55], [200, 220],
+        [  5, 220]
+      ]
+    },
+    {
+      "section_id": "upper_deck_3b",
+      "name": "Upper Deck 3B (Sections 321-332)",
+      "tier": "upper",
+      "elevation_ft": 55.0,
+      "capacity": 6000,
+      "tags": ["third_base_side", "upper"],
+      "polygon": [
+        [  -5, -40], [  -5, 220],
+        [-200, 220], [-175,  55],
+        [ -60, -40]
+      ]
+    },
+    {
+      "section_id": "bleachers",
+      "name": "Bleachers (Sections 201-239)",
+      "tier": "bleachers",
+      "elevation_ft": 12.0,
+      "capacity": 5000,
+      "tags": ["center_field", "bleachers"],
+      "polygon": [
+        [-140, 230], [ -80, 290],
+        [  80, 290], [ 140, 230],
+        [  60, 200], [ -60, 200]
+      ]
+    }
+  ]
+}
